@@ -1,0 +1,4 @@
+stamp,label,target_rps,achieved_rps,duration_s,requests,http_error_rate,p50_s,p95_s,p99_s,max_s,ttft_p50_s,ttft_p95_s,fallback_rate,n_ok,n_fallback_model,n_fallback_faq,n_partial,cost_per_1k_usd,csv
+20261208-091140,"mock upstream (300ms TTFT, 40 tokens), 1 uvicorn worker, Windows laptop",10.0,9.96,301.3,3000,0.0,1.357,1.471,1.742,2.094,0.317,0.335,0.0,3000,0,0,0,0.013713,20261208-091140-load-10rps.csv
+20261208-091140,"mock upstream (300ms TTFT, 40 tokens), 1 uvicorn worker, Windows laptop",25.0,24.89,301.4,7500,0.0,1.215,1.294,1.448,1.573,0.321,0.354,0.0,7500,0,0,0,0.013774,20261208-091140-load-25rps.csv
+20261208-091140,"mock upstream (300ms TTFT, 40 tokens), 1 uvicorn worker, Windows laptop",50.0,49.45,303.3,15000,0.0005,1.168,4.221,7.686,11.471,0.343,0.573,0.0,14993,0,0,0,0.01375,20261208-091140-load-50rps.csv
